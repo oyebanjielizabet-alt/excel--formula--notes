@@ -1,0 +1,4 @@
+=SUMIF(A2:A100,North ", C100)
+=COUNTIF(D2:D100, Overdue")
+=AVEREAGEIF(C2:C100,C100,>products!C:C, Not found")
+=IFERROR(B2/C2,0)
